@@ -1,0 +1,110 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: #fff;
+}
+
+.quiz-container {
+  background: rgba(0,0,0,0.4);
+  padding: 25px;
+  border-radius: 16px;
+  width: 400px;
+  text-align: center;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+}
+
+h1 {
+  margin-bottom: 15px;
+  font-size: 24px;
+}
+
+#qNo {
+  margin-bottom: 12px;
+  font-weight: bold;
+}
+
+#quiz h3 {
+  margin-bottom: 10px;
+}
+
+label {
+  display: block;
+  background: rgba(255,255,255,0.1);
+  margin: 6px 0;
+  padding: 8px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+label:hover {
+  background: rgba(255,255,255,0.2);
+}
+
+.correct {
+  background: rgba(0, 200, 0, 0.7) ;
+}
+
+.wrong {
+  background: rgba(200, 0, 0, 0.7) ;
+}
+
+input[type="text"] {
+  width: 90%;
+  padding: 6px;
+  border-radius: 8px;
+  border: none;
+  outline: none;
+  margin-top: 10px;
+}
+
+#nextBtn {
+  margin-top: 15px;
+  padding: 10px 20px;
+  background: #ffb400;
+  border: none;
+  border-radius: 8px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+#nextBtn:hover {
+  background: #ff9100;
+}
+
+.timer {
+  margin: 12px 0;
+}
+
+.bar {
+  background: rgba(255,255,255,0.2);
+  height: 6px;
+  border-radius: 6px;
+  overflow: hidden;
+}
+
+#barFill {
+  background: #00ffb7;
+  height: 6px;
+  width: 100%;
+  transition: width 1s linear;
+}
+
+#confetti-canvas {
+  position: fixed;
+  top: 0; left: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
